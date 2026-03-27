@@ -1,0 +1,107 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #0f172a;
+  color: white;
+  display: flex;
+  justify-content: center;
+  margin: 0;
+}
+
+.app {
+  width: 100%;
+  max-width: 360px;
+  padding: 15px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.saldo-card {
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.saldo-card p {
+  margin: 0;
+  font-size: 14px;
+}
+
+.saldo-card h2 {
+  margin: 5px 0 0;
+  font-size: 28px;
+}
+
+.form-card {
+  background: #1e293b;
+  padding: 15px;
+  border-radius: 15px;
+  margin-bottom: 15px;
+}
+
+.form-card input,
+.form-card select {
+  width: 100%;
+  padding: 10px;
+  margin: 6px 0;
+  border-radius: 10px;
+  border: none;
+  font-size: 14px;
+}
+
+.botones {
+  display: flex;
+  justify-content: space-between;
+}
+
+button {
+  width: 48%;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.ingreso {
+  background: #22c55e;
+  color: white;
+}
+
+.gasto {
+  background: #ef4444;
+  color: white;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: #1e293b;
+  padding: 12px;
+  margin: 6px 0;
+  border-radius: 10px;
+  font-size: 14px;
+}
+.reporte-card, .grafica-card {
+  background: #1e293b;
+  padding: 15px;
+  border-radius: 15px;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+li button {
+  background: #ef4444;
+  border: none;
+  padding: 5px 8px;
+  border-radius: 6px;
+  color: white;
+  margin-top: 5px;
+}

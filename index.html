@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Mi Billetera</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <h1> Mi Billetera</h1>
+
+  <div class="saldo-card">
+    <p>Saldo actual</p>
+    <h2>$<span id="saldo">0</span></h2>
+  </div>
+
+  <!-- 📅 HOY -->
+  <div class="reporte-card">
+    <h3>📅 Hoy</h3>
+    <p>Ingresos: $<span id="ingresosHoy">0</span></p>
+    <p>Gastos: $<span id="gastosHoy">0</span></p>
+  </div>
+
+  <!-- 📝 FORM -->
+  <div class="form-card">
+    <input type="number" id="monto" placeholder="💵 Monto">
+    <input type="text" id="desc" placeholder="📝 Descripción">
+
+    <select id="categoria">
+      <option value="comida">🍔 Comida</option>
+      <option value="transporte">🚌 Transporte</option>
+      <option value="gasolina">⛽ Gasolina</option>
+      <option value="ocio">🎮 Ocio</option>
+      <option value="otros">📦 Otros</option>
+    </select>
+
+    <div class="botones">
+      <button class="ingreso" onclick="agregarMovimiento('ingreso')">➕ Ingreso</button>
+      <button class="gasto" onclick="agregarMovimiento('gasto')">➖ Gasto</button>
+    </div>
+  </div>
+
+  <!-- 📅 FILTRO -->
+  <div class="reporte-card">
+    <h3>📅 Filtrar por fechas</h3>
+    <input type="date" id="fechaInicio">
+    <input type="date" id="fechaFin">
+    <button onclick="filtrarPorFechas()">Filtrar</button>
+    <button onclick="mostrar()">Limpiar</button>
+  </div>
+
+  <!-- 📊 SEMANA -->
+  <div class="reporte-card">
+    <h3>📊 Semana</h3>
+    <p>Ingresos: $<span id="ingresosSemana">0</span></p>
+    <p>Gastos: $<span id="gastosSemana">0</span></p>
+  </div>
+
+  <!-- 📆 MES -->
+  <div class="reporte-card">
+    <h3>📆 Mes</h3>
+    <p>Ingresos: $<span id="ingresosMes">0</span></p>
+    <p>Gastos: $<span id="gastosMes">0</span></p>
+  </div>
+
+  <!-- 📈 GRÁFICA -->
+  <div class="grafica-card">
+    <h3>📈 Gastos por categoría</h3>
+    <canvas id="grafica"></canvas>
+  </div>
+
+  <!-- 📋 HISTORIAL -->
+  <h3>📋 Historial</h3>
+  <ul id="lista"></ul>
+
+  <!-- 📆 POR DÍAS -->
+  <h3>📅 Resumen por días</h3>
+  <ul id="resumenDias"></ul>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
